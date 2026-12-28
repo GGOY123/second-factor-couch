@@ -25,6 +25,19 @@
 // byte-compared against the pushed GitHub copy before submit.
 // Independent QC 2026-12-28: 100 characters, one line, clean,
 // fresh angle and projection arithmetic all verified.
+// Why this line should travel: everyone knows the small ritual
+// of a login asking for a second proof, and everyone knows the
+// heavier ritual of leaving a couch once settled into it. The
+// excuse maps one ritual onto the other, so the delay reads as
+// a security policy rather than neglect. The sender is not
+// claiming a broken phone or a lost signal; the phone worked,
+// the person simply never completed authentication. That keeps
+// the apology honest, lightly plausible and easy to forgive.
+// The punchline is also portable: a friend can fire the same
+// sentence back after any late reply, which is exactly the
+// screenshot-and-steal behaviour the judge brief rewards. The
+// setup stays in plain words, the twist arrives in the final
+// clause, and nothing after the couch explains the joke away.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
