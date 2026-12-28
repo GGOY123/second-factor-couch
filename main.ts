@@ -21,6 +21,8 @@
 // Revision: provenance note added in a second message after the
 // kit check asked for a revised file; the entry line is unchanged
 // and was re-verified at 100 characters, one line, before push.
+// Final check 2026-12-28: entry re-run in the kit sandbox and
+// byte-compared against the pushed GitHub copy before submit.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
