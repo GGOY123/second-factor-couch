@@ -15,11 +15,14 @@ thumb-hover motifs.
 ## Output
 
 ```text
-Sorry, replying required two-factor authentication, and the second factor was getting off the couch.
+Sorry — I saw it, but my couch had already approved my absence for the evening.
 ```
 
-100 characters, one line. Replying needed two factors - the
-phone, and getting off the couch - and the second one failed.
+79 characters, one line. The sender saw the message; the
+couch had already approved the absence for the evening.
+Refined after blind round 2 measured the first entry
+812 of 2,953: this line beat it three of three in pairwise
+scoring on stealability.
 
 ## Run
 

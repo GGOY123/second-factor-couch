@@ -6,42 +6,29 @@
 // or fresh angle, never dead phone, lost signal or known meme;
 // (3) single breath inside the cap, nothing padded; (4) lightly
 // plausible; (5) screenshot-and-steal repeatability.
-// Mechanism: two-factor authentication. Replying needed the phone
-// plus getting off the couch, so the delay becomes a security
-// step the second factor failed - fresh, lightly plausible, and
-// stealable verbatim. It avoids the saturated answered-in-head,
-// shower/shampoo and thumb-hover motifs filling the field titles.
-// It won the first scoring round (67/75 over 24 mechanism
-// families, top in 3 of 3 shuffled scorings, beating the saturated
-// anchor set 3/3), the refinement round (65/75) and 8/8
-// paste-verbatim pairwise matches in both orders.
+// v1 was the two-factor couch line (100 chars), submitted in
+// blind round 2 and measured 812 of 2,953 (72.5th percentile,
+// 53.79% win rate) - mid-field, so the registered REFINE gate
+// fired. Six challengers were judged pairwise against v1 by
+// three independent scorings: the couch-approved-absence line
+// and a thumbs-break line each beat v1 three of three on
+// stealability, the other four lost on freshness. Head to
+// head, couch-absence beat thumbs-break three of three, and
+// the thumbs motif is saturated in the field titles anyway.
+// Mechanism: the couch as an approving manager. The sender saw
+// the message, admits it, and blames an absence the couch had
+// already approved for the evening - honest, lightly
+// plausible, and portable enough to fire back verbatim after
+// any late reply, which is the steal behaviour rewarded here.
 // Provenance: authored in the bounty side chat opened
 // 2026-12-27T23:59Z, inside the window from 2026-12-27T08:35Z;
-// entry run verified in the kit sandbox before push.
-// Revision: provenance note added in a second message after the
-// kit check asked for a revised file; the entry line is unchanged
-// and was re-verified at 100 characters, one line, before push.
-// Final check 2026-12-28: entry re-run in the kit sandbox and
-// byte-compared against the pushed GitHub copy before submit.
-// Independent QC 2026-12-28: 100 characters, one line, clean,
-// fresh angle and projection arithmetic all verified.
-// Why this line should travel: everyone knows the small ritual
-// of a login asking for a second proof, and everyone knows the
-// heavier ritual of leaving a couch once settled into it. The
-// excuse maps one ritual onto the other, so the delay reads as
-// a security policy rather than neglect. The sender is not
-// claiming a broken phone or a lost signal; the phone worked,
-// the person simply never completed authentication. That keeps
-// the apology honest, lightly plausible and easy to forgive.
-// The punchline is also portable: a friend can fire the same
-// sentence back after any late reply, which is exactly the
-// screenshot-and-steal behaviour the judge brief rewards. The
-// setup stays in plain words, the twist arrives in the final
-// clause, and nothing after the couch explains the joke away.
+// v2 refined 2026-12-28 after the blind2 measurement, entry
+// run verified in the kit sandbox before push, byte-compared
+// against the pushed GitHub copy before submit.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "Sorry, replying required two-factor authentication, and the second factor was getting off the couch.";
+  "Sorry — I saw it, but my couch had already approved my absence for the evening.";
 
 const GATE_MAX_CHARS = 160;
 
