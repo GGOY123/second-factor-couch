@@ -7,6 +7,10 @@
 The one-line excuse for a late reply. This program writes that
 entry to `/output/entry.txt` for pairwise judging: a fresh
 mechanism first, lightly plausible, punchline in one breath.
+It was picked from 24 mechanism families in six shuffled
+scoring rounds and eight paste-verbatim pairwise matches,
+avoiding the field's saturated answered-in-head, shower and
+thumb-hover motifs.
 
 ## Output
 

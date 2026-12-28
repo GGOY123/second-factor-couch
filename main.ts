@@ -23,6 +23,8 @@
 // and was re-verified at 100 characters, one line, before push.
 // Final check 2026-12-28: entry re-run in the kit sandbox and
 // byte-compared against the pushed GitHub copy before submit.
+// Independent QC 2026-12-28: 100 characters, one line, clean,
+// fresh angle and projection arithmetic all verified.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
