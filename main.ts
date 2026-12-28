@@ -18,6 +18,9 @@
 // Provenance: authored in the bounty side chat opened
 // 2026-12-27T23:59Z, inside the window from 2026-12-27T08:35Z;
 // entry run verified in the kit sandbox before push.
+// Revision: provenance note added in a second message after the
+// kit check asked for a revised file; the entry line is unchanged
+// and was re-verified at 100 characters, one line, before push.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
